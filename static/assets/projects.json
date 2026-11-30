@@ -1,5 +1,12 @@
 [
   {
+    "name": "Heartfall - a Tale in Three Lives",
+    "description": "A visual novel role-playing fan game of 3rd Life created by seventy collaborators and lead by Kaze Kazehita.",
+    "tag": "Godot, GDScript, Level Design",
+    "link": "https://heartfall.carrd.co/",
+    "updated": "Oct 13, 2026"
+  },
+  {
     "name": "SnowmanPOV",
     "description": "a ball throwing game I made just for fun and learning game development with JavaScript",
     "tag": "HTML, CSS, JS",
